@@ -1,0 +1,15 @@
+{
+  "timezone": "America/Bogota",
+  "schedule": {
+    "MONDAY": [],
+    "TUESDAY": [],
+    "WEDNESDAY": [],
+    "THURSDAY": [],
+    "FRIDAY": [],
+    "SATURDAY": [{ "open": "18:00", "close": "23:00" }],
+    "SUNDAY": [{ "open": "18:00", "close": "23:00" }]
+  },
+  "holidaySchedule": [{ "open": "18:00", "close": "23:00" }],
+  "displayText": "Sábados, domingos y festivos: 6:00 p. m. a 11:00 p. m.\nDe lunes a viernes no abrimos.",
+  "closedMessage": "En este momento estamos cerrados, pero estaremos felices de atenderte cuando volvamos a abrir."
+}

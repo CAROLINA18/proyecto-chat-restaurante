@@ -1,0 +1,53 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+!.env.*.example
+.secrets/
+*.jks
+*.keystore
+*.p12
+*.pem
+google-services.json
+firebase-service-account*.json
+
+# Configuracion local de Android/Gradle
+local.properties
+.gradle/
+.kotlin/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+captures/
+
+# Herramientas y runtimes instalados localmente
+.tools/
+.runtime/
+
+# Datos locales y archivos generados
+data/
+dist/
+output/
+tmp/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+
+# IDEs y editores
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/

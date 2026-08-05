@@ -1,0 +1,5 @@
+[
+  { "neighborhood": "Centro", "feeCents": 500000 },
+  { "neighborhood": "Norte", "feeCents": 700000 },
+  { "neighborhood": "Sur", "feeCents": 700000 }
+]

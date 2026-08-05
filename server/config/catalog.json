@@ -1,0 +1,37 @@
+[
+  { "code": "JQ21", "name": "Pizza jamón y queso - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza jamon y queso 4 porciones", "pizza de jamon y queso de 4 porciones", "jamon y queso 21 cm", "pizza pequena de jamon y queso"] },
+  { "code": "JQ35", "name": "Pizza jamón y queso - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza jamon y queso 6 8 porciones", "pizza de jamon y queso de 6 a 8 porciones", "jamon y queso 35 cm", "pizza mediana de jamon y queso"] },
+  { "code": "JQ40", "name": "Pizza jamón y queso - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza jamon y queso 8 10 porciones", "pizza de jamon y queso de 8 a 10 porciones", "jamon y queso 40 cm", "pizza grande de jamon y queso"] },
+
+  { "code": "HW21", "name": "Pizza hawaiana - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza hawaiana 4 porciones", "hawaiana 21 cm", "pizza pequena hawaiana"] },
+  { "code": "HW35", "name": "Pizza hawaiana - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza hawaiana 6 8 porciones", "pizza hawaiana de 6 a 8 porciones", "hawaiana 35 cm", "pizza mediana hawaiana"] },
+  { "code": "HW40", "name": "Pizza hawaiana - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza hawaiana 8 10 porciones", "pizza hawaiana de 8 a 10 porciones", "hawaiana 40 cm", "pizza grande hawaiana"] },
+
+  { "code": "MP21", "name": "Pizza maíz y piña - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza maiz pina 4 porciones", "pizza de maiz y pina de 4 porciones", "maiz pina 21 cm", "pizza pequena de maiz y pina"] },
+  { "code": "MP35", "name": "Pizza maíz y piña - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza maiz pina 6 8 porciones", "pizza de maiz y pina de 6 a 8 porciones", "maiz pina 35 cm", "pizza mediana de maiz y pina"] },
+  { "code": "MP40", "name": "Pizza maíz y piña - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza maiz pina 8 10 porciones", "pizza de maiz y pina de 8 a 10 porciones", "maiz pina 40 cm", "pizza grande de maiz y pina"] },
+
+  { "code": "NP21", "name": "Pizza napolitana - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza napolitana 4 porciones", "napolitana 21 cm", "pizza pequena napolitana"] },
+  { "code": "NP35", "name": "Pizza napolitana - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza napolitana 6 8 porciones", "pizza napolitana de 6 a 8 porciones", "napolitana 35 cm", "pizza mediana napolitana"] },
+  { "code": "NP40", "name": "Pizza napolitana - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza napolitana 8 10 porciones", "pizza napolitana de 8 a 10 porciones", "napolitana 40 cm", "pizza grande napolitana"] },
+
+  { "code": "PC21", "name": "Pizza pollo champiñón - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza pollo champinon 4 porciones", "pizza de pollo y champinon de 4 porciones", "pollo champinon 21 cm", "pizza pequena de pollo y champinon"] },
+  { "code": "PC35", "name": "Pizza pollo champiñón - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza pollo champinon 6 8 porciones", "pizza de pollo y champinon de 6 a 8 porciones", "pollo champinon 35 cm", "pizza mediana de pollo y champinon"] },
+  { "code": "PC40", "name": "Pizza pollo champiñón - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza pollo champinon 8 10 porciones", "pizza de pollo y champinon de 8 a 10 porciones", "pollo champinon 40 cm", "pizza grande de pollo y champinon"] },
+
+  { "code": "TC21", "name": "Pizza tres carnes - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza tres carnes 4 porciones", "tres carnes 21 cm", "pizza pequena tres carnes"] },
+  { "code": "TC35", "name": "Pizza tres carnes - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza tres carnes 6 8 porciones", "pizza tres carnes de 6 a 8 porciones", "tres carnes 35 cm", "pizza mediana tres carnes"] },
+  { "code": "TC40", "name": "Pizza tres carnes - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza tres carnes 8 10 porciones", "pizza tres carnes de 8 a 10 porciones", "tres carnes 40 cm", "pizza grande tres carnes"] },
+
+  { "code": "ZM21", "name": "Pizza zamba - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza zamba 4 porciones", "zamba 21 cm", "pizza pequena zamba"] },
+  { "code": "ZM35", "name": "Pizza zamba - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza zamba 6 8 porciones", "pizza zamba de 6 a 8 porciones", "zamba 35 cm", "pizza mediana zamba"] },
+  { "code": "ZM40", "name": "Pizza zamba - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza zamba 8 10 porciones", "pizza zamba de 8 a 10 porciones", "zamba 40 cm", "pizza grande zamba"] },
+
+  { "code": "CL21", "name": "Pizza colombiana - 4 porciones (21 cm)", "priceCents": 1500000, "aliases": ["pizza colombiana 4 porciones", "colombiana 21 cm", "pizza pequena colombiana"] },
+  { "code": "CL35", "name": "Pizza colombiana - 6 a 8 porciones (35 cm)", "priceCents": 3500000, "aliases": ["pizza colombiana 6 8 porciones", "pizza colombiana de 6 a 8 porciones", "colombiana 35 cm", "pizza mediana colombiana"] },
+  { "code": "CL40", "name": "Pizza colombiana - 8 a 10 porciones (40 cm)", "priceCents": 4500000, "aliases": ["pizza colombiana 8 10 porciones", "pizza colombiana de 8 a 10 porciones", "colombiana 40 cm", "pizza grande colombiana"] },
+
+  { "code": "AD21", "name": "Adición para pizza de 4 porciones (21 cm)", "priceCents": 550000, "aliases": ["adicion pizza 4 porciones", "adicion 21 cm", "extra pizza pequena"] },
+  { "code": "AD35", "name": "Adición para pizza de 6 a 8 porciones (35 cm)", "priceCents": 700000, "aliases": ["adicion pizza 6 8 porciones", "adicion 35 cm", "extra pizza mediana"] },
+  { "code": "AD40", "name": "Adición para pizza de 8 a 10 porciones (40 cm)", "priceCents": 800000, "aliases": ["adicion pizza 8 10 porciones", "adicion 40 cm", "extra pizza grande"] }
+]
